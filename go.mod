@@ -8,7 +8,7 @@ require (
 	github.com/luxfi/ids v1.3.2
 	github.com/luxfi/math v1.5.1
 	github.com/luxfi/timer v1.1.1
-	github.com/luxfi/utils v1.3.1
+	github.com/luxfi/util v1.3.4
 	github.com/stretchr/testify v1.11.1
 	github.com/thepudds/fzgen v0.4.3
 	go.uber.org/mock v0.6.0
@@ -91,6 +91,7 @@ require (
 	github.com/luxfi/pq v1.1.0 // indirect
 	github.com/luxfi/runtime v1.3.1 // indirect
 	github.com/luxfi/sampler v1.1.0 // indirect
+	github.com/luxfi/utils v1.3.1 // indirect
 	github.com/luxfi/validators v1.3.1 // indirect
 	github.com/luxfi/version v1.0.1 // indirect
 	github.com/luxfi/vm v1.3.12 // indirect

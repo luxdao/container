@@ -7,7 +7,7 @@ import (
 	"cmp"
 
 	"github.com/luxfi/math"
-	"github.com/luxfi/utils"
+	"github.com/luxfi/util"
 )
 
 var (
