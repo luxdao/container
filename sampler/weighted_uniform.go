@@ -52,7 +52,7 @@ func (s *weightedUniform) Initialize(weights []uint64) error {
 
 	offset := 0
 	for i, weight := range weights {
-		for j := uint64(0); j < weight; j++ {
+		for range weight {
 			s.indices[offset] = i
 			offset++
 		}

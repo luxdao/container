@@ -6,11 +6,11 @@ package container
 
 // List interface for sequential data
 type List[T any] interface {
-	Front() interface{}
-	Back() interface{}
+	Front() any
+	Back() any
 	PushFront(T)
 	PushBack(T)
-	Remove(interface{})
+	Remove(any)
 	Len() int
 }
 

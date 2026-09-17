@@ -19,7 +19,7 @@ type ObjectPool[T any] struct {
 func NewObjectPool[T any](new func() T, reset func(T)) *ObjectPool[T] {
 	return &ObjectPool[T]{
 		pool: sync.Pool{
-			New: func() interface{} {
+			New: func() any {
 				return new()
 			},
 		},
@@ -51,7 +51,7 @@ type ByteSlicePool struct {
 func NewByteSlicePool(size int) *ByteSlicePool {
 	return &ByteSlicePool{
 		pool: sync.Pool{
-			New: func() interface{} {
+			New: func() any {
 				return make([]byte, size)
 			},
 		},
@@ -80,7 +80,7 @@ type BufferPool struct {
 func NewBufferPool() *BufferPool {
 	return &BufferPool{
 		pool: sync.Pool{
-			New: func() interface{} {
+			New: func() any {
 				return new(bytes.Buffer)
 			},
 		},
@@ -112,7 +112,7 @@ type MapPool[K comparable, V any] struct {
 func NewMapPool[K comparable, V any]() *MapPool[K, V] {
 	return &MapPool[K, V]{
 		pool: sync.Pool{
-			New: func() interface{} {
+			New: func() any {
 				return make(map[K]V)
 			},
 		},
@@ -142,7 +142,7 @@ type SlicePool[T any] struct {
 func NewSlicePool[T any](initialCap int) *SlicePool[T] {
 	return &SlicePool[T]{
 		pool: sync.Pool{
-			New: func() interface{} {
+			New: func() any {
 				return make([]T, 0, initialCap)
 			},
 		},
