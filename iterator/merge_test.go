@@ -9,8 +9,8 @@ import (
 
 	"github.com/stretchr/testify/require"
 
-	"github.com/luxfi/container/iterator"
-	"github.com/luxfi/ids"
+	"lux.network/container/iterator"
+	"lux.network/ids"
 )
 
 func TestMerge(t *testing.T) {

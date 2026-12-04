@@ -6,7 +6,7 @@ package iterator
 import (
 	"github.com/google/btree"
 
-	"github.com/luxfi/container/heap"
+	"lux.network/container/heap"
 )
 
 var _ Iterator[any] = (*merged[any])(nil)

@@ -8,8 +8,8 @@ import (
 	"maps"
 	"slices"
 
-	chainblock "github.com/luxfi/consensus/engine/chain/block"
-	"github.com/luxfi/ids"
+	chainblock "lux.network/consensus/engine/chain/block"
+	"lux.network/ids"
 )
 
 // Tree handles the propagation of block acceptance and rejection to inner

@@ -8,7 +8,7 @@ import (
 	"math"
 	"testing"
 
-	safemath "github.com/luxfi/math"
+	safemath "lux.network/math"
 )
 
 func BenchmarkWeightedHeapSampling(b *testing.B) {
